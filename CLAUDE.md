@@ -66,6 +66,8 @@ Don't hand-edit the generated `site/*.html` files, because the next build overwr
 
 **Stone section background (v2 only, Dec 1):** the 64px grid on `.grid-bg` (two homepage sections and one on Services) was replaced because it repeated earlier Apex sites. `dark.css` now layers an oversized double roofline from the logo's house outline (top right, with a short red segment), fine SVG grain, a soft light from the top left and a faint red glow at the bottom right. Don't bring back grid or dot patterns.
 
+**Footer map strip (v2 only, Dec 1):** the client supplied the Google Business Profile, https://maps.google.com/?cid=8041913552765024381 (`GBP` / `GBP_EMBED` in `build.py`). The small "Our Office" map column is gone (the link grid is 4 columns on desktop). Below the columns, a full-width map strip (`.ftr__mapband`) embeds the GBP listing with Google's place card. Under it, a red credit bar (`.ftr__base`) holds the copyright and legal links. The "Visit the office" contact card links to the GBP.
+
 **Homepage About CTA (v2 only, Dec 1):** the Roberto/Paula cards (`.ab__duo`) are removed and the "Meet Roberto and Paula" button is replaced by a CTA pair (`.ab__cta`): "Start Your Project" to `contact.html#form` and "Call (831) 566-9040" (`tel:`).
 
 **Red heading accents (v2 only, Nov 26):** every red heading word (`h1 em`, `h2 em` in all contexts) uses the red button's gradient, `linear-gradient(180deg,#dc1d24,#b3121a)`, instead of the flat `#b8141b`/`#f0464c`. The hero outline uses the solid `#dc1d24`, since text strokes can't take a gradient.
@@ -96,7 +98,7 @@ Shared components (in `site.css`, defined once for both versions):
 4. **Project photos.** Both project placeholders use the Nov 17 shoot (one house), with the house number blurred. Replace them with Paula's organized Dropbox photos once they arrive, and confirm the project names with Gelmarc.
 5. **Commercial and fire pages** use residential photos for now.
 6. **License.** The logo shows LIC #977818, but Podio has no license field, so the license isn't shown anywhere else until Mary confirms it.
-7. **Google Business Profile.** The link isn't confirmed as verified, so it's left out.
+7. **Google Business Profile.** Supplied by the client on Dec 1 (cid 8041913552765024381) and used in v2's footer map and "Visit the office" link.
 8. **Content route.** Gelmarc audits all copy; this is the developer draft.
 9. **Branding check.** REF is pre-branded per Mary (Nov 9), so the build goes straight to the developer.
 

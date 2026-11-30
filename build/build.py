@@ -10,6 +10,9 @@ except ImportError:
 DARK = THEME == "dark"
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "site")
+# Google Business Profile, supplied by the client on Dec 1, 2026
+GBP = "https://maps.google.com/?cid=8041913552765024381"
+GBP_EMBED = "https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!3m2!1m1!4s8041913552765024381"
 SVC = {s["slug"]: s for s in SERVICES}
 CTY = {c["slug"]: c for c in CITIES}
 E = html.escape
@@ -175,7 +178,7 @@ def band(h2="Let's Talk About Your Project", sub="Tell us what you are planning.
     contacts=[
         ("phone","Call us",BIZ["phone"],f'tel:{BIZ["tel"]}'),
         ("mail","Email",BIZ["email"],f'mailto:{BIZ["email"]}'),
-        ("pin","Visit the office",f'{BIZ["addr1"]}, {BIZ["addr2"]}',"https://www.google.com/maps/search/?api=1&query="+BIZ["addr1"].replace(" ","+")+",+"+BIZ["addr2"].replace(" ","+")),
+        ("pin","Visit the office",f'{BIZ["addr1"]}, {BIZ["addr2"]}',GBP),
     ]
     cards="".join(f'<a class="fcon" href="{h}"{" target=%s_blank%s rel=%snoopener%s" % ((chr(34),)*4) if h.startswith("http") else ""}><span class="fcon__i">{I[i]}</span><span class="fcon__t"><small>{E(l)}</small><b>{E(v)}</b></span><span class="fcon__go">{I["up"]}</span></a>' for i,l,v,h in contacts)
     return f'''<section class="fband" aria-labelledby="band-h"><div class="fband__panel">
@@ -220,9 +223,11 @@ def footer(with_band=True, band_h2=None, band_sub=None):
       <div><h3>Company</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="blog.html">Blogs</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div><h3>Services</h3><ul>{svc}</ul></div>
       <div><h3>Projects</h3><ul>{prj}<li><a href="projects.html">All Projects</a></li></ul></div>
-      <div><h3>Our Office</h3><div class="ftr__map"><iframe title="Map of REF Builders office in Campbell, CA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=710+E+McGlincy+Ln+Ste+109,+Campbell,+CA+95008&amp;z=11&amp;output=embed"></iframe></div></div>
     </div>
-    <div class="ftr__bot">
+  </div>
+  <div class="ftr__mapband"><iframe title="REF Builders on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="{GBP_EMBED}"></iframe></div>
+  <div class="ftr__base">
+    <div class="wrap ftr__bot">
       <p style="margin:0">&copy; 2026 REF Builders | Designed &amp; Managed by <a href="https://apexops.agency" target="_blank" rel="noopener">Apex Operations</a></p>
       <ul><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms and Conditions</a></li><li><button type="button" class="termly-display-preferences">Cookie Preferences</button></li></ul>
     </div>

@@ -250,3 +250,19 @@ h1 em,h2 em,.hero h1 em,.ihero h1 em,.sec--dark h2 em,.fband h2 em,.inset h2 em{
 /* homepage About: the Roberto/Paula cards are removed and the button is a CTA pair (Dec 1) */
 .ab__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:8px}
 .ab__cta .link-ar{margin:0;align-self:center}
+
+/* ---------------------------------------------------------------
+   Footer: full-width Google Business Profile map strip and a red
+   credit bar (Dec 1 feedback). The small "Our Office" map column is
+   gone, so the link grid is four columns on desktop.
+   --------------------------------------------------------------- */
+@media (min-width:1241px){.ftr__g{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.ftr__mapband{margin-top:clamp(40px,5vw,64px);height:clamp(260px,24vw,340px);background:#1a1e1c;border-top:1px solid var(--line)}
+.ftr__mapband,.ftr__mapband iframe{border-radius:0!important}
+.ftr__mapband iframe{display:block;width:100%;height:100%;border:0}
+.ftr__base{background:linear-gradient(180deg,#9e1118,#7d0c12);color:rgba(255,255,255,.82)}
+.ftr__base .ftr__bot{margin-top:0;border-top:0;padding:18px var(--gutter);align-items:center}
+.ftr__base a,.ftr__base button{color:#fff}
+.ftr__base a:hover,.ftr__base button:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.ftr__mapband{height:300px}.ftr__base .ftr__bot{flex-direction:column;align-items:flex-start;gap:10px}}
+.ftr__base .ftr__bot ul{gap:8px 22px;margin:0;align-items:center}.ftr__base .ftr__bot li{line-height:1.5}
