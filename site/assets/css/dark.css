@@ -246,3 +246,7 @@ h1 em,h2 em,.hero h1 em,.ihero h1 em,.sec--dark h2 em,.fband h2 em,.inset h2 em{
   background-repeat:no-repeat,repeat,no-repeat,no-repeat;
 }
 @media (max-width:640px){.grid-bg{background-size:110% auto,160px 160px,100% 100%,100% 100%;background-position:right -30% top 12px,0 0,0 0,0 0}}
+
+/* homepage About: the Roberto/Paula cards are removed and the button is a CTA pair (Dec 1) */
+.ab__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:8px}
+.ab__cta .link-ar{margin:0;align-self:center}

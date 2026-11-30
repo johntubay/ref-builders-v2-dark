@@ -443,8 +443,7 @@ def page_home():
     <h2 id="about-h" data-split>One team, from foundation <em>to final finish.</em></h2>
     <p class="lede rv">REF Builders is a residential and commercial general contractor in Campbell, led by Roberto Flamenco and Paula.</p>
     <p class="rv muted">Roberto began in construction after arriving in the United States at 17 and brings more than 25 years of hands-on experience in foundations, framing and engineering coordination. Paula coordinates the finishes that bring a completed property together.</p>
-    <div class="ab__duo rv"><div><span class="pill-badge">The rough</span><b>Roberto</b><small>Foundations, framing, engineering</small></div><div><span class="pill-badge">The finish</span><b>Paula</b><small>Finishes, selections, details</small></div></div>
-    <div class="rv">{btn("Meet Roberto and Paula","about.html")}</div>
+    <div class="ab__cta rv">{btn("Start Your Project")}<a class="link-ar" href="tel:{BIZ["tel"]}">Call {BIZ["phone"]}{I["ar"]}</a></div>
   </div>
   <div class="ab__media">
     {house("house--ab", stretch=True)}

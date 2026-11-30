@@ -66,6 +66,8 @@ Don't hand-edit the generated `site/*.html` files, because the next build overwr
 
 **Stone section background (v2 only, Dec 1):** the 64px grid on `.grid-bg` (two homepage sections and one on Services) was replaced because it repeated earlier Apex sites. `dark.css` now layers an oversized double roofline from the logo's house outline (top right, with a short red segment), fine SVG grain, a soft light from the top left and a faint red glow at the bottom right. Don't bring back grid or dot patterns.
 
+**Homepage About CTA (v2 only, Dec 1):** the Roberto/Paula cards (`.ab__duo`) are removed and the "Meet Roberto and Paula" button is replaced by a CTA pair (`.ab__cta`): "Start Your Project" to `contact.html#form` and "Call (831) 566-9040" (`tel:`).
+
 **Red heading accents (v2 only, Nov 26):** every red heading word (`h1 em`, `h2 em` in all contexts) uses the red button's gradient, `linear-gradient(180deg,#dc1d24,#b3121a)`, instead of the flat `#b8141b`/`#f0464c`. The hero outline uses the solid `#dc1d24`, since text strokes can't take a gradient.
 
 **Centered homepage hero (v2 only, Nov 26):** the eyebrow, H1, subtitle and button sit in one centered column near the bottom of the video, at the same bottom spacing as v1 (v1 keeps the bottom-left headline with the subtitle and button on the right). A soft radial shade behind the text keeps it readable. "to finish." in the H1 is a red outline (`.ol`, `-webkit-text-stroke` ~.035em, `#dc1d24`); it sits outside the `<em>` because the em paints its red fill through every letter inside it.
@@ -83,7 +85,7 @@ Shared components (in `site.css`, defined once for both versions):
 - Floating pill header with a blur effect. It's see-through over the home hero and becomes a dark bar once you scroll.
 - Rounded corners: 28px for large panels, 20px for cards. Eyebrows are small pills with a red dot.
 - Buttons are red pills with a dark arrow circle; `.btn--light` is the white variant.
-- Home components: `.ab` (About, with a floating 25+ badge), `.vcards` (four staggered value cards), `.sx` (service explorer: hovering a tile swaps the large photo), `.scards` (six step cards with red number badges), `.mappanel` (dark map with a city list), `.inset` (featured-projects drone panel with glass cards).
+- Home components: `.ab` (About, with a floating 25+ badge; v2 drops its Roberto/Paula cards), `.vcards` (four staggered value cards), `.sx` (service explorer: hovering a tile swaps the large photo), `.scards` (six step cards with red number badges), `.mappanel` (dark map with a city list), `.inset` (featured-projects drone panel with glass cards).
 - Motion: word-by-word heading reveals (`data-split`), rounded image reveals (`.wipe`), fade-ups (`.rv`) and light parallax (`data-para`). All of it respects reduced motion.
 - Fonts: Outfit for headings and Inter for body, both from Google Fonts. There's no brand font guide, so the headings use a sans serif as the rules require.
 
