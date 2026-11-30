@@ -60,6 +60,7 @@ I = {
  "mail":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
  "pin":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
  "ig":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+ "google":'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.85 3.19-1.79 4.13-1.15 1.15-2.93 2.4-6.05 2.4-4.83 0-8.6-3.89-8.6-8.72s3.77-8.72 8.6-8.72c2.6 0 4.51 1.03 5.91 2.35l2.31-2.31C18.75 1.44 16.13 0 12.48 0 5.87 0 .31 5.39.31 12s5.56 12 12.17 12c3.57 0 6.27-1.17 8.37-3.36 2.16-2.16 2.84-5.21 2.84-7.67 0-.76-.05-1.47-.17-2.05H12.48z"/></svg>',
  "yelp":'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.3 2.4c-.9-.2-4.6.9-5.3 1.5-.3.3-.4.6-.3 1l3.6 6.2c.6 1 2.1.6 2.1-.6V3.4c0-.5-.2-.9-.1-1zM9.5 14l-5 1.6c-.4.1-.6.5-.6.9.1 1 .9 3.4 1.6 4 .3.3.7.3 1 .2l3.9-3.6c.8-.8.2-2.1-.9-2zm1.8 1.7-.1 5.3c0 .4.3.8.7.8 1 .2 3.5-.2 4.2-.7.3-.2.4-.6.3-1l-3.2-4.6c-.6-.9-1.9-.6-1.9.2zm2.8-2.9 5 1.5c.4.1.8-.1.9-.5.4-.9.5-3.4.1-4.2-.2-.4-.6-.5-1-.4l-4.9 2c-1 .4-1 1.9-.1 1.6zm-.4-2.5 3.6-3.8c.3-.3.3-.7.1-1-.6-.8-2.8-2.1-3.8-2.1-.4 0-.7.3-.8.7l-.7 5.2c-.2 1.1 1 1.6 1.6 1z"/></svg>',
 }
 
@@ -218,6 +219,7 @@ def footer(with_band=True, band_h2=None, band_sub=None):
         <div class="ftr__social">
           <a href="{BIZ["instagram"]}" target="_blank" rel="noopener" aria-label="REF Builders on Instagram">{I["ig"]}</a>
           <a href="{BIZ["yelp"]}" target="_blank" rel="noopener" aria-label="REF Builders on Yelp">{I["yelp"]}</a>
+          <a href="{GBP}" target="_blank" rel="noopener" aria-label="REF Builders on Google">{I["google"]}</a>
         </div>
       </div>
       <div><h3>Company</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="blog.html">Blogs</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li></ul></div>
