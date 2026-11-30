@@ -435,7 +435,7 @@ def page_home():
     s+=header("Home", inner=False)
     s+=f'''<main id="main">
 <section class="hero" aria-label="Introduction">
-  <div class="hero__media"><video data-auto autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true"><source src="assets/video/ref-hero.mp4" type="video/mp4"></video></div>
+  <div class="hero__media"><video data-auto autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg?v={ver("assets/img/hero-poster.jpg")}" aria-hidden="true"><source src="assets/video/ref-hero.mp4?v={ver("assets/video/ref-hero.mp4")}" type="video/mp4"></video></div>
   <div class="wrap hero__in">
     <div class="hero__grid">
       <div class="hero__head">{eyebrow("General Contractor in Campbell, CA")}<h1 data-split>Built right. <em>From foundation</em> <span class="ol">to finish.</span></h1></div>
