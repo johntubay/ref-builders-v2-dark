@@ -64,6 +64,8 @@ Don't hand-edit the generated `site/*.html` files, because the next build overwr
 
 **Type (v2 only, Nov 26):** headings are **Anton**, all caps (client's pick); paragraphs are **Jost**, a refined geometric sans, with 1.7 line height. Montserrat, Archivo Expanded, Plus Jakarta Sans and Be Vietnam Pro were tried first. Anton has a single 400 weight, so heading weights are pinned to 400 and `font-synthesis-weight:none` stops faux bold. The generator loads both from Google Fonts when `THEME = "dark"`, and `--head`/`--body` point to them. Heading sizes are set per context in `dark.css` sets every heading context explicitly (sizes bumped ~25-30% on Nov 26 at the client's request). `.ihero h1` and `.faq__side h2` are capped so RECONSTRUCTION fits, and the `.scope`/`.card` titles drop to 17px on phones. When adding a heading style, check long words such as RECONSTRUCTION at 390px.
 
+**Stone section background (v2 only, Dec 1):** the 64px grid on `.grid-bg` (two homepage sections and one on Services) was replaced because it repeated earlier Apex sites. `dark.css` now layers an oversized double roofline from the logo's house outline (top right, with a short red segment), fine SVG grain, a soft light from the top left and a faint red glow at the bottom right. Don't bring back grid or dot patterns.
+
 **Red heading accents (v2 only, Nov 26):** every red heading word (`h1 em`, `h2 em` in all contexts) uses the red button's gradient, `linear-gradient(180deg,#dc1d24,#b3121a)`, instead of the flat `#b8141b`/`#f0464c`. The hero outline uses the solid `#dc1d24`, since text strokes can't take a gradient.
 
 **Centered homepage hero (v2 only, Nov 26):** the eyebrow, H1, subtitle and button sit in one centered column near the bottom of the video, at the same bottom spacing as v1 (v1 keeps the bottom-left headline with the subtitle and button on the right). A soft radial shade behind the text keeps it readable. "to finish." in the H1 is a red outline (`.ol`, `-webkit-text-stroke` ~.035em, `#dc1d24`); it sits outside the `<em>` because the em paints its red fill through every letter inside it.
@@ -74,7 +76,7 @@ For reference, Version 1 (Light):
 **Version 1, light: "Modern architectural"** (inspired by Nuvo ADU and the Vericlean preview)
 - Palette in `site.css` `:root`: paper `#f8f7f3`, stone `#efece6`, ink `#1c1f1d`, forest `#262b28` (dark panels), sage `#8a9a86` / `#5f6f5c`, and brand red `#d9161d` on buttons and badges only.
 - Headings are Outfit 500. The second phrase in `<em>` is muted grey, for example "Built right. *From foundation to finish.*"
-- Light sections alternate with stone sections that have a faint grid (`.grid-bg`). The map, featured projects and form band are dark rounded panels.
+- Light sections alternate with stone sections that have a faint grid (`.grid-bg`; v2 replaces it with the roofline texture). The map, featured projects and form band are dark rounded panels.
 - In v1 the footer is light and uses the dark logo; in v2 it is `#0a0b0b` with the white logo.
 
 Shared components (in `site.css`, defined once for both versions):

@@ -226,3 +226,23 @@ h4{font-size:18px}
 
 /* red heading accents use the red button's gradient (Nov 26 feedback) */
 h1 em,h2 em,.hero h1 em,.ihero h1 em,.sec--dark h2 em,.fband h2 em,.inset h2 em{--grad:linear-gradient(180deg,#dc1d24,#b3121a)}
+
+/* ---------------------------------------------------------------
+   Version 2: stone section background (Dec 1 feedback). Replaces the
+   64px grid, which repeated what earlier Apex sites use. Built from the
+   logo instead: an oversized double roofline (the house outline around
+   "REF"), fine concrete-like grain, a soft light from the top left and
+   a faint red glow at the bottom right. No repeating lines.
+   --------------------------------------------------------------- */
+.grid-bg{
+  background-color:var(--stone);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 560' preserveAspectRatio='xMaxYMin meet'%3E%3Cg fill='none' stroke-linejoin='miter'%3E%3Cpolyline points='40,560 520,110 1000,560' stroke='rgba(255,255,255,.08)' stroke-width='3'/%3E%3Cpolyline points='110,560 520,176 930,560' stroke='rgba(255,255,255,.05)' stroke-width='2'/%3E%3Cpolyline points='792,315 880,397' stroke='rgba(220,29,36,.5)' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 60% 70% at 0% 0%,rgba(255,255,255,.045),transparent 70%),
+    radial-gradient(ellipse 50% 60% at 100% 100%,rgba(217,22,29,.07),transparent 70%);
+  background-size:min(820px,62%) auto,180px 180px,100% 100%,100% 100%;
+  background-position:right -2% top 24px,0 0,0 0,0 0;
+  background-repeat:no-repeat,repeat,no-repeat,no-repeat;
+}
+@media (max-width:640px){.grid-bg{background-size:110% auto,160px 160px,100% 100%,100% 100%;background-position:right -30% top 12px,0 0,0 0,0 0}}
